@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой первый сайт</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+            padding: 50px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            max-width: 500px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            background: #4CAF50;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Привет! 👋</h1>
+        <p>Это простой сайт на HTML в одном файле.</p>
+        <button onclick="sayHello()">Нажми меня</button>
+        <p id="result"></p>
+    </div>
+
+    <script>
+        function sayHello() {
+            document.getElementById("result").innerText = "Ты нажал кнопку!";
+        }
+    </script>
+
+</body>
+</html>
